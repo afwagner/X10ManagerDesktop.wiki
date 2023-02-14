@@ -1,11 +1,3 @@
-Copyright (c) February 2006 trekkerphotoart.com
-
-Document Date: February 11, 2023
-
-Document Author: Alan Wagner
-
-X10ManagerDesktop and X10Manager (command line)
-
 Manage Schedules and their Events for X10 Controllers and Devices
 
 Project developed using:
