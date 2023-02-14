@@ -1,3 +1,7 @@
+Document Date: February 11, 2023
+
+Document Author: Alan Wagner
+
 Manage Schedules and their Events for X10 Controllers and Devices
 
 Project developed using:
