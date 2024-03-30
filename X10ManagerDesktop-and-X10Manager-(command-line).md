@@ -52,6 +52,15 @@ Specifications:
 	- For each CM11A Controller: RS-232 Port (4800 baud, 8 data bits, no parity, 1 stop bit, no flow control)
 	- For each CM15A Controller: USB Port (1.1, 2, 3)
 
+- Notes regarding CM15A USB Interface:
+	- USB Interface uses "X10 USB ActiveHome (ACPI-compliant)" driver provided with MS Windows (usually plug-n-play will automatically load the driver).
+	- A copy of "X10 USB ActiveHome (ACPI-compliant)" driver is provided with the project. Windows Server 2019, needed the driver installed manually.
+	- Programmatically, c#.net CreateFile(), WriteFile() and ReadFile() are used to access the USB interface.
+	- USB endpoint 0x81 is data from the controller - read (IN)
+	- USB reads from the controller are multiples of 8 bytes.
+	- USB endpoint 0x02 is data to the controller - write (OUT)
+	- USB write byte count is determined by the CM15A_Function used for the write.
+
 ======================================================
 
 1st Time Quick Start:
