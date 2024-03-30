@@ -237,5 +237,6 @@ The "C:\X10Manager\Examples\X10Manager_createX10DbTables.cmd" command file can b
 after a database is created in the MS SQL Server and the above connection strings are modified.
 
 If already using MS Access and want to change over to MS SQL Server:
+
 	1) Backup database BEFORE changing connection strings.
 	2) Restore database AFTER changing connection strings and running "X10Manager_createX10DbTables.cmd".
