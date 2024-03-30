@@ -2,7 +2,7 @@ Document Date: March 27, 2024
 
 Document Author: Alan Wagner
 
-Manage Schedules and their Events for X10 Controllers and X10 Devices/Units.
+Manage Schedules and their Events for X10 Controllers and X10 Devices/Units/Modules.
 - Multiple X10 Controllers can be used simultaneously.
 - Easily move X10 Units between X10 Controllers.
 - MS Access is the default database.
